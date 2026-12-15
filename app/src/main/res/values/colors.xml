@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7656C9</color>
+    <color name="surface">#F7F4FC</color>
+    <color name="text_muted">#716B7D</color>
+    <color name="card_surface">#FFFFFF</color>
+</resources>

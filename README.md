@@ -39,7 +39,7 @@ Berikut dokumentasi tampilan dan pengujian aplikasi dari P9 sampai P12.
 |:---:|:---:|
 | <img src="daftar_pengguna.jpeg" width="180"> | <img src="fitur.jpeg" width="180"> |
 
-| P12 – Notifikasi | P12 – Kamera dan Lokasi | Pengujian Koneksi |
+| P12 – Notifikasii | P12 – Kamera dan Lokasi | Pengujian Koneksi |
 |:---:|:---:|:---:|
 | <img src="notifikasi.jpeg" width="150"> | <img src="kamera_lokasi.jpeg" width="150"> | <img src="koneksi_tanpa_internet.jpeg" width="150"> |
 

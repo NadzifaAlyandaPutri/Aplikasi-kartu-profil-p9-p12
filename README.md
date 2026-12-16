@@ -1,31 +1,37 @@
-# Kartu Profil
+# Project Kartu Profil Pertemuan 9–12
 
-Aplikasi Android untuk mengelola data profil, menyimpan data secara lokal, mengambil daftar pengguna dari REST API, serta mencoba beberapa fitur perangkat.
+Aplikasi Android berbasis Kotlin yang dibuat untuk memenuhi tugas praktikum Pemrograman Mobile pertemuan 9–12. Aplikasi ini digunakan untuk mengelola data profil, mengambil data dari API, serta memanfaatkan beberapa fitur perangkat Android.
 
 ## Fitur Aplikasi
 
-1. Form profil dengan validasi nama, email, dan tahun lahir.
-2. Penyimpanan data profil menggunakan SharedPreferences.
-3. Halaman informasi profil.
-4. Daftar pengguna dari JSONPlaceholder menggunakan Retrofit dan RecyclerView.
-5. Pemanggilan API menggunakan Kotlin Coroutines.
-6. Notifikasi lokal.
-7. Pengambilan foto melalui aplikasi kamera.
-8. Pembacaan lokasi terakhir perangkat.
+1. **Form Profil** – Mengisi dan memvalidasi data nama, email, dan tahun lahir.
+2. **SharedPreferences** – Menyimpan data profil secara lokal agar tetap tersedia saat aplikasi dibuka kembali.
+3. **Informasi Profil** – Menampilkan data profil yang telah disimpan.
+4. **REST API** – Mengambil dan menampilkan daftar pengguna dari JSONPlaceholder menggunakan Retrofit dan RecyclerView.
+5. **Kotlin Coroutines** – Menjalankan proses pengambilan data secara asynchronous.
+6. **Notifikasi Lokal** – Menampilkan notifikasi melalui perangkat Android.
+7. **Kamera** – Mengambil foto menggunakan aplikasi kamera perangkat.
+8. **Lokasi** – Membaca informasi lokasi perangkat menggunakan LocationManager.
 
 ## Teknologi yang Digunakan
 
 - Kotlin
 - Android Studio
 - XML Layout
+- SharedPreferences
 - Retrofit
 - Gson
 - RecyclerView
 - Kotlin Coroutines
-- SharedPreferences
 - Android Notification
 - Camera Activity Result
 - LocationManager
+
+## API
+
+Aplikasi menggunakan JSONPlaceholder sebagai sumber data daftar pengguna.
+
+https://jsonplaceholder.typicode.com/users
 
 ## Dokumentasi Screenshot
 
@@ -41,25 +47,25 @@ Berikut dokumentasi tampilan dan pengujian aplikasi dari P9 sampai P12.
 
 | P12 – Notifikasii | P12 – Kamera dan Lokasi | Pengujian Koneksi |
 |:---:|:---:|:---:|
-| <img src="notifikasi.jpeg" width="150"> | <img src="kamera_lokasi.jpeg" width="150"> | <img src="koneksi_tanpa_internet.jpeg" width="150"> |
+| <img src="notifikasii.jpeg" width="150"> | <img src="kamera_lokasi.jpeg" width="150"> | <img src="pengujian_koneksi.jpeg" width="150"> |
+## Cara Menjalankan Project
 
-## API
-
-Daftar pengguna diperoleh dari JSONPlaceholder:
-
-https://jsonplaceholder.typicode.com/users
-
-## Menjalankan Project
-
-1. Buka folder project melalui Android Studio.
+1. Buka project melalui Android Studio.
 2. Tunggu proses Gradle Sync selesai.
 3. Hubungkan perangkat Android atau gunakan emulator.
-4. Jalankan aplikasi melalui tombol Run.
-5. Pastikan perangkat terhubung ke internet untuk menguji fitur daftar pengguna dari API.
+4. Jalankan aplikasi dengan tombol Run.
+5. Berikan izin perangkat jika diminta.
 
-## Pengujian
+## Pengujian Aplikasi
 
-1. Simpan profil dengan data yang valid, lalu buka kembali untuk memeriksa data tersimpan.
-2. Uji validasi dengan data kosong atau format yang tidak valid.
-3. Buka daftar pengguna untuk menguji koneksi API.
-4. Uji notifikasi, kamera, dan lokasi dengan memberikan izin yang diminta.
+- Mengisi dan menyimpan data profil.
+- Memeriksa validasi input.
+- Menguji penyimpanan SharedPreferences.
+- Mengambil dan menampilkan data dari REST API.
+- Menguji proses asynchronous menggunakan Coroutine.
+- Menguji notifikasi, kamera, dan lokasi.
+
+---
+
+**Mata Kuliah:** Pemrograman Mobile  
+**Pertemuan:** 9–12  
